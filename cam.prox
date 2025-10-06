@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Internet Privacy & Proxies — Learn & Stay Legal</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#60a5fa;
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071026 0%, #0b1220 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:980px;margin:36px auto;padding:20px}
+    header{display:flex;gap:16px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#2563eb,#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin-top:8px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.02)}
+    .section-title{font-size:1.05rem;margin-bottom:10px}
+    .muted{color:var(--muted);font-size:0.95rem}
+    ul{padding-left:18px}
+    pre{background:var(--glass);padding:12px;border-radius:8px;overflow:auto;color:#cbe6ff}
+    footer{margin-top:28px;color:var(--muted);font-size:0.9rem;text-align:center}
+    nav a{color:var(--accent);text-decoration:none;margin-right:12px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(96,165,250,0.08);color:var(--accent);font-weight:600;font-size:0.85rem}
+    @media (max-width:900px){.grid{grid-template-columns:1fr;}.container{margin:16px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">IP</div>
+      <div>
+        <h1>Internet Privacy & Proxies — Learn & Stay Legal</h1>
+        <p class="lead">An educational resource about proxies, VPNs, legal/ethical use, and safer alternatives.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="section-title">What is a proxy or VPN?</div>
+          <p class="muted">High level: a <strong>proxy</strong> is a server that forwards web requests; a <strong>VPN</strong> creates an encrypted tunnel from your device to a network. Both change how your traffic appears to the outside world. This page is educational and does not provide ways to bypass or evade network controls.</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">Legal & Ethical Considerations</div>
+          <ul class="muted">
+            <li>Using privacy tools for legitimate purposes (security, remote work, privacy) is legal in many places — but check local law.</li>
+            <li>Do not use privacy or proxy tools to commit wrongdoing, violate workplace/school policies, or bypass paid access to content.</li>
+            <li>Administrators may monitor or restrict networks for security; bypassing those controls may violate agreements or law.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">Privacy Checklist (what you can do)</div>
+          <ul class="muted">
+            <li>Keep software and OS updated.</li>
+            <li>Use strong, unique passwords and a reputable password manager.</li>
+            <li>Enable multi-factor authentication where available.</li>
+            <li>Use HTTPS sites and be careful with public Wi-Fi — prefer device VPNs when on public networks.</li>
+            <li>Review privacy settings in your browser and social accounts; clear cookies regularly or use private browsing.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">Resources & Next Steps</div>
+          <p class="muted">Below are suggested resources you can add links for. This template intentionally does not link to services that enable bypassing restrictions.</p>
+          <ul class="muted">
+            <li>How VPNs work — overview articles and vendor pages.</li>
+            <li>Browser privacy guides and extensions (ad blockers, tracker blockers).</li>
+            <li>Official documentation for lawful remote access solutions (for IT admins).</li>
+            <li>Contact your network administrator if you believe access is improperly restricted.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">Embed: Example — Network Privacy FAQ</div>
+          <pre>
+Q: Is using a proxy always illegal?
+A: No — it depends on intent, local law, and policies. Using a proxy for legitimate privacy or testing your own services is often OK, but evading restricted access can have consequences.
+
+Q: Who do I ask if something's blocked at work/school?
+A: Start with your IT or network admin. They can explain policy and — if necessary — whitelist legitimate services.
+          </pre>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div class="pill">Educational</div>
+              <div style="font-weight:700;margin-top:8px">Quick Links</div>
+            </div>
+          </div>
+
+          <nav style="margin-top:12px">
+            <a href="#about">About</a>
+            <a href="#resources">Resources</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <div style="margin-top:12px" class="muted">
+            <strong>Want a different site?</strong>
+            <p class="muted" style="margin-top:8px">If you'd like, I can: provide a multi-page site, add a blog, or generate a site that lists reputable tools (with legal guidance).</p>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:8px">
+            <button onclick="alert('This is a template. Replace with your contact form or email link.')" style="flex:1;padding:10px;border-radius:10px;border:0;background:linear-gradient(90deg,#2563eb,#06b6d4);color:#06202b;font-weight:700;cursor:pointer">Contact</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title">Host this page</div>
+          <div class="muted">
+            You can host this file as a static site on GitHub Pages, Netlify, or any static host. This is a single-file starter — tell me where you want to deploy and I can give deployment steps.
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>Created: Educational template • No unblocker or bypass tools included.</div>
+    </footer>
+  </div>
+</body>
+</html>
